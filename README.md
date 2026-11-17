@@ -2,15 +2,19 @@
 
 A comprehensive, multi-page business intelligence and data analysis project using **T-SQL (SQL Server)** and **Power BI** to evaluate multi-year retail performance, customer demographics, and product inventory insights.
 
+## 🔗 Live Interactive Dashboard
+
+[View the Live Dashboard Here](https://app.powerbi.com/view?r=eyJrIjoiNGUzMDM1NjItMWEwOS00YWZkLTg0NTYtNjQxZGZkOTg1N2YxIiwidCI6IjJiYjZlNWJjLWMxMDktNDdmYi05NDMzLWMxYzZmNGZhMzNmZiIsImMiOjl9)
+
 ---
 
 ## 📂 Repository Structure & Project Files
 
 This repository contains all necessary resources to run, review, and interact with the project:
 
-* 📊 **Interactive Power BI Report:** [`Retail Stores Sales Analytics.pbix`](./Retail%20Stores%20Sales%20Analytics.pbix) *(Download & open in Power BI Desktop for full interactivity)*
-* 📜 **SQL Query Script:** [`Technology & Clothes Store.sql`](./Technology%20%26%20Clothes%20Store.sql) *(T-SQL script for querying, data management, and business aggregations)*
-* 🖼️ **Executive Dashboards:** High-resolution preview screenshots included below.
+- 📊 **Interactive Power BI Report:** [`Retail Stores Sales Analytics.pbix`](./Retail%20Stores%20Sales%20Analytics.pbix) *(Download & open in Power BI Desktop for full interactivity)*
+- 📜 **SQL Query Script:** [`Technology & Clothes Store.sql`](./Technology%20%26%20Clothes%20Store.sql) *(T-SQL script for querying, data management, and business aggregations)*
+- 🖼️ **Executive Dashboards:** High-resolution preview screenshots included below.
 
 ---
 
@@ -43,7 +47,7 @@ Below are high-resolution snapshots of the interactive **Power BI** dashboard pa
 - **Inventory Metrics:** 345 Total Products and 43.3K Total Units Sold.
 - **Top Seller:** *Abaja | Black | L* identified as the top-selling product.
 
-![Technology and Clothes Store Dashboard 3](./Technology%20and%20Clothes%20Store%20Dashboard%3.png)
+![Technology and Clothes Store Dashboard 3](./Technology%20and%20Clothes%20Store%20Dashboard%203.png)
 
 ---
 
